@@ -1,9 +1,13 @@
 django>=4.2
 djangorestframework
-opencv-python
+opencv-python-headless
 numpy
 ultralytics
 pymodbus
 pandas
 openpyxl
 websockets
+gunicorn
+whitenoise
+psycopg2-binary
+
